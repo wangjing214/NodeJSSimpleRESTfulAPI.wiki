@@ -55,3 +55,5 @@ route -
   server.js: r={"code":200,"body":"infoPost success.postparam:iamusernam_getparam:stringuser_info"}  
 server -  
 ```
+# 浏览器访问
+http://somewebsite:8888
